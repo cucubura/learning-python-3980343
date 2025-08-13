@@ -2,13 +2,14 @@
 # Working with modules of code
 
 # import the math module, which contains features for working with mathematics
-
-
+from math import pi
+import math
+print(math.sqrt(16))
 # import a specific part of the module so you can refer to it more easily
 
 
 # import a module and give it a different name
-
+print(pi)
 
 # the math module contains lots of pre-built functions
 
@@ -17,7 +18,8 @@
 
 
 # Generate a random number between 100 and 200
-
+import random
+print(random.randrange(100, 200))
 
 # try some of the math functions for yourself here:
 

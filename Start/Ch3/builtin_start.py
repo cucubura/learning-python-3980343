@@ -19,7 +19,7 @@ print(prefix,str(result))
 
 # range(start, stop, step) will create a range of numbers 
 # You can use ranges along with loops 
-
+print(range(0,10))
 
 # the print function itself is pretty flexible - you can embed variables directly in it
 greeting = "Hello!"
